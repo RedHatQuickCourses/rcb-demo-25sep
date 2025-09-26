@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Configuration for optimal usage :: Introducing RHEL Lightspeed for RHEL Systems</title>
+    <link rel="prev" href="installation-process-of-the-command-line-assistant.html">
+    <link rel="next" href="../hands-on-lab/hands-on-lab.html">
+    <meta name="generator" content="Antora 3.1.3">
+    <link rel="stylesheet" href="../../../_/css/site.css">
+    <script>var uiRootPath = '../../../_'</script>
+  </head>
+  <body class="article">
+<header class="header">
+  <nav class="navbar">
+    <div class="navbar-brand">
+      <a class="navbar-item" href="https://www.redhat.com" target="_blank"><img src="../../../_/img/redhat-logo.png" height="40px" alt="Red Hat"></a>
+      <a class="navbar-item" style="font-size: 24px; color: white" href="../../..">Introducing RHEL Lightspeed for RHEL Systems</a>
+      <button class="navbar-burger" data-target="topbar-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <div id="topbar-nav" class="navbar-menu">
+      <div class="navbar-end">
+        <a class="navbar-item" href="https://github.com/RedHatQuickCourses/REPLACEREPONAME/issues" target="_blank">Report Issues</a>
+      </div>
+    </div>
+  </nav>
+</header>
+<div class="body">
+<div class="nav-container" data-component="rcb-demo-25sep" data-version="1">
+  <aside class="nav">
+    <div class="panels">
+<div class="nav-panel-menu is-active" data-panel="menu">
+  <nav class="nav-menu">
+    <h3 class="title"><a href="../index.html">Introducing RHEL Lightspeed for RHEL Systems</a></h3>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="0">
+<ul class="nav-list">
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="../index.html">Home</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="0">
+<ul class="nav-list">
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="../LABENV/index.html">Lab Environment</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="0">
+<ul class="nav-list">
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <a class="nav-link" href="../the-command-line-assistant-powered-by-rhel-lightspeed/the-command-line-assistant-powered-by-rhel-lightspeed.html">The Command-Line Assistant Powered by RHEL Lightspeed</a>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../the-command-line-assistant-powered-by-rhel-lightspeed/understanding-the-role-of-the-command-line-assistant-in-rhel-lightspeed.html">Understanding the role of the command-line assistant in RHEL Lightspeed</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../the-command-line-assistant-powered-by-rhel-lightspeed/utilizing-the-assistant-for-answering-rhel-related-questions.html">Utilizing the assistant for answering RHEL related questions</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../the-command-line-assistant-powered-by-rhel-lightspeed/troubleshooting-and-fixing-issues-with-assistant-assistance.html">Troubleshooting and fixing issues with assistant assistance</a>
+  </li>
+</ul>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="0">
+<ul class="nav-list">
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <a class="nav-link" href="installing-the-command-line-assistant-powered-by-rhel-lightspeed.html">Installing the Command-Line Assistant Powered by RHEL Lightspeed</a>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="installation-process-of-the-command-line-assistant.html">Installation process of the command-line assistant</a>
+  </li>
+  <li class="nav-item is-current-page" data-depth="2">
+    <a class="nav-link" href="configuration-for-optimal-usage.html">Configuration for optimal usage</a>
+  </li>
+</ul>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="0">
+<ul class="nav-list">
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <a class="nav-link" href="../hands-on-lab/hands-on-lab.html">Hands-on Lab</a>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../hands-on-lab/setting-up-the-command-line-assistant-in-a-test-rhel-environment.html">Setting up the command-line assistant in a test RHEL environment</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../hands-on-lab/performing-interactive-workflows-to-solve-issues-and-implement-new-features.html">Performing interactive workflows to solve issues and implement new features</a>
+  </li>
+</ul>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="0">
+<ul class="nav-list">
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="../appendix/appendix.html">Appendix</a>
+  </li>
+</ul>
+  </li>
+</ul>
+  </nav>
+</div>
+<div class="nav-panel-explore" data-panel="explore">
+  <div class="context">
+    <span class="title">Introducing RHEL Lightspeed for RHEL Systems</span>
+    <span class="version">1</span>
+  </div>
+  <ul class="components">
+    <li class="component is-current">
+      <a class="title" href="../index.html">Introducing RHEL Lightspeed for RHEL Systems</a>
+      <ul class="versions">
+        <li class="version is-current is-latest">
+          <a href="../index.html">1</a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</div>
+    </div>
+  </aside>
+</div>
+<main class="article">
+<div class="toolbar" role="navigation">
+<button class="nav-toggle"></button>
+  <a href="../index.html" class="home-link"></a>
+<nav class="breadcrumbs" aria-label="breadcrumbs">
+  <ul>
+    <li><a href="../index.html">Introducing RHEL Lightspeed for RHEL Systems</a></li>
+    <li><a href="installing-the-command-line-assistant-powered-by-rhel-lightspeed.html">Installing the Command-Line Assistant Powered by RHEL Lightspeed</a></li>
+    <li><a href="configuration-for-optimal-usage.html">Configuration for optimal usage</a></li>
+  </ul>
+</nav>
+</div>
+  <div class="content">
+<aside class="toc sidebar" data-title="Contents" data-levels="2">
+  <div class="toc-menu"></div>
+</aside>
+<article class="doc">
+<h1 class="page">Configuration for optimal usage</h1>
+<div class="sect1">
+<h2 id="_configuration_for_optimal_usage"><a class="anchor" href="#_configuration_for_optimal_usage"></a>Configuration for Optimal Usage</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>To ensure optimal usage of the command-line assistant powered by RHEL Lightspeed, you can customize its configuration according to your specific needs. This section will guide you through adjusting settings such as proxy configurations and database connections.</p>
+</div>
+<div class="sect2">
+<h3 id="_7_1_setting_up_a_proxy_configuration"><a class="anchor" href="#_7_1_setting_up_a_proxy_configuration"></a>7.1. Setting Up a Proxy Configuration</h3>
+<div class="paragraph">
+<p>If your environment requires Internet access via a proxy, you can configure the command-line assistant to use it. Follow these steps:</p>
+</div>
+<div class="paragraph">
+<p><strong>Prerequisites:</strong>
+- The command-line assistant powered by RHEL Lightspeed is installed.
+- Root access to your system.</p>
+</div>
+<div class="paragraph">
+<p><strong>Procedure:</strong></p>
+</div>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>Access the proxy configuration by opening the <code>/etc/xdg/command-line-assistant/config.toml</code> configuration file.</p>
+</li>
+<li>
+<p>Locate and change the following block in the <code>config.toml</code> file:</p>
+<div class="literalblock">
+<div class="content">
+<pre>   ```
+   # Backend settings for communicating with the external API.
+   [backend]
+   ...
+   # proxies = { http = "http://example-host:8002", https = "https://example-host:8002" }
+   ```
+3. Uncomment the `proxies` key and define your `http` or `https` proxy host:</pre>
+</div>
+</div>
+<div class="literalblock">
+<div class="content">
+<pre>   ```
+   [backend]
+   …
+   # For a https proxy host
+   proxies = { https = "https://&lt;your-https-proxy-host:1234&gt;" }
+   ```
+4. After making the changes, restart `clad` for the changes to be effective:</pre>
+</div>
+</div>
+<div class="literalblock">
+<div class="content">
+<pre>```
+$ sudo systemctl restart clad
+```</pre>
+</div>
+</div>
+</li>
+</ol>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_7_2_connecting_to_a_different_database"><a class="anchor" href="#_7_2_connecting_to_a_different_database"></a>7.2. Connecting to a Different Database</h3>
+<div class="paragraph">
+<p>In some cases, you might need to connect the command-line assistant to a different database. To do this, modify the <code>database</code> settings in the <code>config.toml</code> file:</p>
+</div>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>Open the <code>/etc/xdg/command-line-assistant/config.toml</code> configuration file.</p>
+</li>
+<li>
+<p>Locate and change the following block in the <code>config.toml</code> file:</p>
+<div class="literalblock">
+<div class="content">
+<pre>   ```
+   # Database settings for storing user history and other data.
+   [database]
+   type = "sqlite"
+   path = "/path/to/database.db"
+   ```
+3. Update the `type` and `path` settings according to your desired database type and location.</pre>
+</div>
+</div>
+</li>
+<li>
+<p>Save the changes and restart <code>clad</code>:</p>
+<div class="literalblock">
+<div class="content">
+<pre>```
+$ sudo systemctl restart clad
+```</pre>
+</div>
+</div>
+</li>
+</ol>
+</div>
+</div>
+</div>
+</div>
+<nav class="pagination">
+  <span class="prev"><a href="installation-process-of-the-command-line-assistant.html">Installation process of the command-line assistant</a></span>
+  <span class="next"><a href="../hands-on-lab/hands-on-lab.html">Hands-on Lab</a></span>
+</nav>
+</article>
+  </div>
+</main>
+</div>
+<footer class="footer">
+  <img src="../../../_/img/rhl-logo-red.png" height="40px" alt="Red Hat"  href="https://redhat.com" >
+</footer><script id="site-script" src="../../../_/js/site.js" data-ui-root-path="../../../_"></script>
+<script async src="../../../_/js/vendor/highlight.js"></script>
+  </body>
+</html>

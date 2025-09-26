@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Setting up the command-line assistant in a test RHEL environment :: Introducing RHEL Lightspeed for RHEL Systems</title>
+    <link rel="prev" href="hands-on-lab.html">
+    <link rel="next" href="performing-interactive-workflows-to-solve-issues-and-implement-new-features.html">
+    <meta name="generator" content="Antora 3.1.3">
+    <link rel="stylesheet" href="../../../_/css/site.css">
+    <script>var uiRootPath = '../../../_'</script>
+  </head>
+  <body class="article">
+<header class="header">
+  <nav class="navbar">
+    <div class="navbar-brand">
+      <a class="navbar-item" href="https://www.redhat.com" target="_blank"><img src="../../../_/img/redhat-logo.png" height="40px" alt="Red Hat"></a>
+      <a class="navbar-item" style="font-size: 24px; color: white" href="../../..">Introducing RHEL Lightspeed for RHEL Systems</a>
+      <button class="navbar-burger" data-target="topbar-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <div id="topbar-nav" class="navbar-menu">
+      <div class="navbar-end">
+        <a class="navbar-item" href="https://github.com/RedHatQuickCourses/REPLACEREPONAME/issues" target="_blank">Report Issues</a>
+      </div>
+    </div>
+  </nav>
+</header>
+<div class="body">
+<div class="nav-container" data-component="rcb-demo-25sep" data-version="1">
+  <aside class="nav">
+    <div class="panels">
+<div class="nav-panel-menu is-active" data-panel="menu">
+  <nav class="nav-menu">
+    <h3 class="title"><a href="../index.html">Introducing RHEL Lightspeed for RHEL Systems</a></h3>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="0">
+<ul class="nav-list">
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="../index.html">Home</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="0">
+<ul class="nav-list">
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="../LABENV/index.html">Lab Environment</a>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="0">
+<ul class="nav-list">
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <a class="nav-link" href="../the-command-line-assistant-powered-by-rhel-lightspeed/the-command-line-assistant-powered-by-rhel-lightspeed.html">The Command-Line Assistant Powered by RHEL Lightspeed</a>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../the-command-line-assistant-powered-by-rhel-lightspeed/understanding-the-role-of-the-command-line-assistant-in-rhel-lightspeed.html">Understanding the role of the command-line assistant in RHEL Lightspeed</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../the-command-line-assistant-powered-by-rhel-lightspeed/utilizing-the-assistant-for-answering-rhel-related-questions.html">Utilizing the assistant for answering RHEL related questions</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../the-command-line-assistant-powered-by-rhel-lightspeed/troubleshooting-and-fixing-issues-with-assistant-assistance.html">Troubleshooting and fixing issues with assistant assistance</a>
+  </li>
+</ul>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="0">
+<ul class="nav-list">
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <a class="nav-link" href="../installing-the-command-line-assistant-powered-by-rhel-lightspeed/installing-the-command-line-assistant-powered-by-rhel-lightspeed.html">Installing the Command-Line Assistant Powered by RHEL Lightspeed</a>
+<ul class="nav-list">
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../installing-the-command-line-assistant-powered-by-rhel-lightspeed/installation-process-of-the-command-line-assistant.html">Installation process of the command-line assistant</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="../installing-the-command-line-assistant-powered-by-rhel-lightspeed/configuration-for-optimal-usage.html">Configuration for optimal usage</a>
+  </li>
+</ul>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="0">
+<ul class="nav-list">
+  <li class="nav-item" data-depth="1">
+    <button class="nav-item-toggle"></button>
+    <a class="nav-link" href="hands-on-lab.html">Hands-on Lab</a>
+<ul class="nav-list">
+  <li class="nav-item is-current-page" data-depth="2">
+    <a class="nav-link" href="setting-up-the-command-line-assistant-in-a-test-rhel-environment.html">Setting up the command-line assistant in a test RHEL environment</a>
+  </li>
+  <li class="nav-item" data-depth="2">
+    <a class="nav-link" href="performing-interactive-workflows-to-solve-issues-and-implement-new-features.html">Performing interactive workflows to solve issues and implement new features</a>
+  </li>
+</ul>
+  </li>
+</ul>
+  </li>
+  <li class="nav-item" data-depth="0">
+<ul class="nav-list">
+  <li class="nav-item" data-depth="1">
+    <a class="nav-link" href="../appendix/appendix.html">Appendix</a>
+  </li>
+</ul>
+  </li>
+</ul>
+  </nav>
+</div>
+<div class="nav-panel-explore" data-panel="explore">
+  <div class="context">
+    <span class="title">Introducing RHEL Lightspeed for RHEL Systems</span>
+    <span class="version">1</span>
+  </div>
+  <ul class="components">
+    <li class="component is-current">
+      <a class="title" href="../index.html">Introducing RHEL Lightspeed for RHEL Systems</a>
+      <ul class="versions">
+        <li class="version is-current is-latest">
+          <a href="../index.html">1</a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</div>
+    </div>
+  </aside>
+</div>
+<main class="article">
+<div class="toolbar" role="navigation">
+<button class="nav-toggle"></button>
+  <a href="../index.html" class="home-link"></a>
+<nav class="breadcrumbs" aria-label="breadcrumbs">
+  <ul>
+    <li><a href="../index.html">Introducing RHEL Lightspeed for RHEL Systems</a></li>
+    <li><a href="hands-on-lab.html">Hands-on Lab</a></li>
+    <li><a href="setting-up-the-command-line-assistant-in-a-test-rhel-environment.html">Setting up the command-line assistant in a test RHEL environment</a></li>
+  </ul>
+</nav>
+</div>
+  <div class="content">
+<aside class="toc sidebar" data-title="Contents" data-levels="2">
+  <div class="toc-menu"></div>
+</aside>
+<article class="doc">
+<h1 class="page">Setting up the command-line assistant in a test RHEL environment</h1>
+<div class="sect1">
+<h2 id="_hands_on_lab_setting_up_the_command_line_assistant_in_a_test_rhel_environment"><a class="anchor" href="#_hands_on_lab_setting_up_the_command_line_assistant_in_a_test_rhel_environment"></a>Hands-on Lab: Setting up the Command-Line Assistant in a Test RHEL Environment</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>In this hands-on lab, you will learn how to set up the command-line assistant powered by RHEL Lightspeed in a test Red Hat Enterprise Linux (RHEL) 10 environment. This activity will guide you through the installation process and basic configuration for optimal usage.</p>
+</div>
+<div class="sect2">
+<h3 id="_prerequisites"><a class="anchor" href="#_prerequisites"></a>Prerequisites</h3>
+<div class="ulist">
+<ul>
+<li>
+<p>A test RHEL 10 environment (physical or virtual)</p>
+</li>
+<li>
+<p>Root or sudo privileges</p>
+</li>
+</ul>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_step_1_update_your_system"><a class="anchor" href="#_step_1_update_your_system"></a>Step 1: Update your system</h3>
+<div class="paragraph">
+<p>Begin by updating your RHEL 10 system to ensure you have the latest packages and security patches installed.</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">sudo subscription-manager update --releasever=10</code></pre>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_step_2_install_the_command_line_assistant"><a class="anchor" href="#_step_2_install_the_command_line_assistant"></a>Step 2: Install the command-line assistant</h3>
+<div class="paragraph">
+<p>Next, install the command-line assistant using the <code>dnf</code> package manager.</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">sudo dnf install -y rhel-lightsspeed-cli</code></pre>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_step_3_configure_the_command_line_assistant"><a class="anchor" href="#_step_3_configure_the_command_line_assistant"></a>Step 3: Configure the command-line assistant</h3>
+<div class="paragraph">
+<p>After installation, configure the command-line assistant for optimal usage. You can customize the settings according to your preferences.</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">cli-config</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>This command will open the configuration file in your default text editor. Make sure to set the following options:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p><code>enable_ai</code>: Set to <code>true</code> to enable AI-driven assistance.</p>
+</li>
+<li>
+<p><code>log_file</code>: Specify the path for logging assistant interactions.</p>
+</li>
+<li>
+<p><code>history_file</code>: Specify the path for storing command history.</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>Save and close the file after making the necessary changes.</p>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_step_4_verify_the_installation"><a class="anchor" href="#_step_4_verify_the_installation"></a>Step 4: Verify the installation</h3>
+<div class="paragraph">
+<p>To verify that the command-line assistant is installed and configured correctly, run the following command:</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">cli -v</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>You should see the version information and other details about the command-line assistant.</p>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_step_5_test_the_command_line_assistant"><a class="anchor" href="#_step_5_test_the_command_line_assistant"></a>Step 5: Test the command-line assistant</h3>
+<div class="paragraph">
+<p>Now, test the command-line assistant by asking a question related to RHEL. For example:</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-bash hljs" data-lang="bash">cli "What is the default shell for the root user in RHEL 10?"</code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>The assistant should provide an accurate response based on the available information.</p>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_conclusion"><a class="anchor" href="#_conclusion"></a>Conclusion</h3>
+<div class="paragraph">
+<p>By completing this hands-on lab, you have successfully set up the command-line assistant powered by RHEL Lightspeed in</p>
+</div>
+</div>
+</div>
+</div>
+<nav class="pagination">
+  <span class="prev"><a href="hands-on-lab.html">Hands-on Lab</a></span>
+  <span class="next"><a href="performing-interactive-workflows-to-solve-issues-and-implement-new-features.html">Performing interactive workflows to solve issues and implement new features</a></span>
+</nav>
+</article>
+  </div>
+</main>
+</div>
+<footer class="footer">
+  <img src="../../../_/img/rhl-logo-red.png" height="40px" alt="Red Hat"  href="https://redhat.com" >
+</footer><script id="site-script" src="../../../_/js/site.js" data-ui-root-path="../../../_"></script>
+<script async src="../../../_/js/vendor/highlight.js"></script>
+  </body>
+</html>
