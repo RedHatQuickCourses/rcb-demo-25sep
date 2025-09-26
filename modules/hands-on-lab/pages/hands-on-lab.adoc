@@ -1,0 +1,10 @@
+#  Hands-on Lab
+
+**Hands-on Lab**
+
+This lab provides a practical, interactive experience for users to set up and utilize the command-line assistant powered by RHEL Lightspeed in a test RHEL environment. Key activities include:
+
+- Installing and configuring the command-line assistant
+- Performing interactive workflows to solve issues and implement new RHEL features
+- Gaining hands-on experience with the assistant's capabilities, such as answering RHEL-related questions, troubleshooting, and understanding log files
+- Learning to leverage AI-driven expertise for managing RHEL systems effectively

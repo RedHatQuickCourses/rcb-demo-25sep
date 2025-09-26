@@ -1,0 +1,8 @@
+#  The Command-Line Assistant Powered by RHEL Lightspeed
+
+- The command-line assistant powered by RHEL Lightspeed is an AI-driven tool within the RHEL command-line interface.
+- It leverages Red Hat's extensive knowledge base, including Knowledge Centered Service (KCS) articles and RHEL documentation.
+- Users can interact with the assistant to answer RHEL-related questions, troubleshoot issues, understand log files, and seek recommendations.
+- The assistant facilitates interactive workflows for problem-solving, feature implementation, information retrieval, and more.
+- It simplifies RHEL management for both novice and experienced users by providing accessible, AI-powered expertise.
+- The assistant's capabilities extend to helping users navigate complex RHEL tasks with ease and efficiency.

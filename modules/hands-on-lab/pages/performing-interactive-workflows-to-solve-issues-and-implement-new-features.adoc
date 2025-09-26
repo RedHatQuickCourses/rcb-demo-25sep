@@ -1,0 +1,35 @@
+#  Performing interactive workflows to solve issues and implement new features
+
+== Performing Interactive Workflows to Solve Issues and Implement New Features
+
+The command-line assistant powered by RHEL Lightspeed is designed to facilitate interactive workflows, enabling users to solve issues and implement new features efficiently. This section will guide you through the process of leveraging these interactive workflows for practical problem-solving and feature implementation.
+
+1.1. Solving Issues with Interactive Workflows
+
+When encountering a problem in your RHEL environment, you can engage the command-line assistant to guide you through an interactive workflow. Here's a step-by-step example:
+
+a. **Initiate the Assistant:** Start by invoking the command-line assistant within your RHEL terminal.
+
+b. **Describe the Issue:** Clearly articulate the problem you're facing using plain language. The assistant will interpret your description and offer relevant suggestions.
+
+c. **Follow the Suggestions:** The assistant will propose a series of steps to address the issue. Follow these instructions carefully, and the assistant will provide real-time feedback and additional guidance as needed.
+
+d. **Verify the Solution:** Once the proposed steps have been executed, verify that the issue has been resolved. If not, re-engage the assistant for further assistance.
+
+1.2. Implementing New Features with Interactive Workflows
+
+The command-line assistant can also assist in implementing new RHEL features. Here's a simplified workflow for this purpose:
+
+a. **Identify the Feature:** Determine the specific RHEL feature you wish to implement.
+
+b. **Invoke the Assistant:** Engage the command-line assistant and describe your intention to implement the feature.
+
+c. **Follow the Feature Implementation Workflow:** The assistant will outline a series of steps tailored to the feature you want to implement. Execute these steps in sequence, and the assistant will offer insights and recommendations along the way.
+
+d. **Validate the Implementation:** After completing the steps, validate that the feature has been successfully implemented. If necessary, consult the assistant for troubleshooting or further guidance.
+
+By following these interactive workflows, you can effectively harness the power of the command-line assistant to solve issues and implement new features in your RHEL environment. Remember, the assistant is designed to understand plain language, so feel free to communicate in a conversational manner.
+
+**Hands-on Lab Activity:**
+
+In the upcoming hands-on lab, you will

@@ -1,0 +1,44 @@
+#  Installation process of the command-line assistant
+
+== Installing the Command-Line Assistant Powered by RHEL Lightspeed
+
+The command-line assistant powered by RHEL Lightspeed is readily available through the official RHEL repositories. This section will guide you through the installation process, ensuring you can start leveraging its capabilities for answering RHEL-related questions and troubleshooting system issues.
+
+### Prerequisites
+
+Before proceeding with the installation, ensure that:
+
+1. You have a subscribed RHEL system. For more information on system registration, refer to the [Getting Started with RHEL System Registration](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html/getting_started_with_the_rhel_8_web_console/index) documentation.
+
+### Installation Procedure
+
+To install the command-line assistant, run the following command on your RHEL system as a user with sudo privileges:
+
+```bash
+sudo dnf install command-line-assistant
+```
+
+This command will download and install the command-line assistant from the official RHEL repositories. Red Hat does not support using the `pip install command-line-assistant` method, so avoid this approach.
+
+### Verification
+
+After the installation, verify that the command-line assistant is correctly installed and functioning by running the following command:
+
+```bash
+c "How to install python?"
+```
+
+The output should resemble the following example:
+
+```
++*+ Asking RHEL Lightspeed
+To install python....
+```
+
+To disable color output in the command-line assistant, use the `NO_COLOR` environment variable:
+
+```bash
+NO_COLOR=1 c "How to install python?"
+```
+
+With the command-line assistant now installed and verified, you can proceed to explore its features, such as asking questions, attaching files, checking history, redirecting command output, capturing terminal activity, and submitting feedback. Additionally, you can utilize the assistant for debugging or troubleshooting system issues, as detailed in subsequent sections.

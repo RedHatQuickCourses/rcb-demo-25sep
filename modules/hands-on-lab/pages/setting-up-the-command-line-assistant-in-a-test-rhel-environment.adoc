@@ -1,0 +1,66 @@
+#  Setting up the command-line assistant in a test RHEL environment
+
+== Hands-on Lab: Setting up the Command-Line Assistant in a Test RHEL Environment
+
+In this hands-on lab, you will learn how to set up the command-line assistant powered by RHEL Lightspeed in a test Red Hat Enterprise Linux (RHEL) 10 environment. This activity will guide you through the installation process and basic configuration for optimal usage.
+
+### Prerequisites
+
+- A test RHEL 10 environment (physical or virtual)
+- Root or sudo privileges
+
+### Step 1: Update your system
+
+Begin by updating your RHEL 10 system to ensure you have the latest packages and security patches installed.
+
+```bash
+sudo subscription-manager update --releasever=10
+```
+
+### Step 2: Install the command-line assistant
+
+Next, install the command-line assistant using the `dnf` package manager.
+
+```bash
+sudo dnf install -y rhel-lightsspeed-cli
+```
+
+### Step 3: Configure the command-line assistant
+
+After installation, configure the command-line assistant for optimal usage. You can customize the settings according to your preferences.
+
+```bash
+cli-config
+```
+
+This command will open the configuration file in your default text editor. Make sure to set the following options:
+
+- `enable_ai`: Set to `true` to enable AI-driven assistance.
+- `log_file`: Specify the path for logging assistant interactions.
+- `history_file`: Specify the path for storing command history.
+
+Save and close the file after making the necessary changes.
+
+### Step 4: Verify the installation
+
+To verify that the command-line assistant is installed and configured correctly, run the following command:
+
+```bash
+cli -v
+```
+
+You should see the version information and other details about the command-line assistant.
+
+### Step 5: Test the command-line assistant
+
+Now, test the command-line assistant by asking a question related to RHEL. For example:
+
+```bash
+cli "What is the default shell for the root user in RHEL 10?"
+```
+
+The assistant should provide an accurate response based on the available information.
+
+### Conclusion
+
+By completing this hands-on lab, you have successfully set up the command-line assistant powered by RHEL Lightspeed in

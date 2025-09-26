@@ -1,0 +1,41 @@
+#  Utilizing the assistant for answering RHEL related questions
+
+== Utilizing the Assistant for Answering RHEL Related Questions
+
+The command-line assistant powered by RHEL Lightspeed is designed to help answer a wide range of RHEL related questions. It simplifies the process of finding solutions to common issues and gaining insights into RHEL functionalities by allowing users to interact with it using plain language, rather than complex commands.
+
+To utilize the assistant for answering RHEL related questions, follow these steps:
+
+1. **Access the Command-Line Assistant:**
+   Use the "c" command followed by your question in quotation marks. For example:
+
+   ```
+   $ c "What is the default shell for a new user in RHEL?"
+   ```
+
+2. **Ask Specific Questions:**
+   The command-line assistant can help you with various tasks, such as:
+   - Understanding RHEL concepts and features
+   - Troubleshooting issues like SSHD failing to start or SELinux problems
+   - Finding information on specific commands, files, or configurations
+   - Deciphering log entries and system messages
+
+   Here are some examples of questions you can ask:
+
+   ```
+   $ c "How do I check the status of the sshd service?"
+   $ c "What does the error message 'SELinux is preventing the httpd from binding to port 80' mean?"
+   $ c "How can I find all the files in the /etc directory that have been modified in the last hour?"
+   ```
+
+3. **Avoid Sensitive Data:**
+   Be mindful not to enter sensitive information when using the command-line assistant, such as personal data, business-sensitive information, confidential information, or system data. The assistant is not intended to process such data.
+
+4. **Interactive Workflows:**
+   You can use the command-line assistant for interactive workflows to solve issues, implement new RHEL features, find information, and more. For instance, you can run a command and then use the assistant to help understand the output and possible next steps.
+
+By effectively utilizing the command-line assistant powered by RHEL Lightspeed, you can enhance your productivity and streamline your RHEL system management tasks. Remember to always review the assistant's responses for accuracy before implementing any suggestions.
+
+**Next Steps:**
+
+- [Installing the Command-Line Assistant Powered by RHEL Lightspeed](#installing-the-command-line-assistant-powered-by-rhel-lightspeed

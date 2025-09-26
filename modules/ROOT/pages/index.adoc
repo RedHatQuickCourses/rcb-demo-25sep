@@ -1,22 +1,25 @@
-= An Example Quick Course
+=   Introducing RHEL Lightspeed for RHEL Systems
 :navtitle: Home
 
 == Introduction
 
-Course Title: Course title FIXME
+Course Title:   Introducing RHEL Lightspeed for RHEL Systems
 
 Description:
 Course description FIXME
 
 Duration: FIXME hours
 
-== Objectives
+== Topics covered in this course
 
-On completing this course, you should be able to:
 
-* Observable, measurable objective...
-* Observable, measurable objective...
-* Observable, measurable objective...
+*  The Command-Line Assistant Powered by RHEL Lightspeed
+
+*   Installing the Command-Line Assistant Powered by RHEL Lightspeed
+
+*  Hands-on Lab
+
+
 
 == Prerequisites
 

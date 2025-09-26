@@ -1,0 +1,4 @@
+* xref:the-command-line-assistant-powered-by-rhel-lightspeed.adoc[]
+** xref:understanding-the-role-of-the-command-line-assistant-in-rhel-lightspeed.adoc[]
+** xref:utilizing-the-assistant-for-answering-rhel-related-questions.adoc[]
+** xref:troubleshooting-and-fixing-issues-with-assistant-assistance.adoc[]
